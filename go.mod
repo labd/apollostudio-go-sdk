@@ -3,7 +3,7 @@ module github.com/labd/apollostudio-go-sdk
 go 1.27
 
 require (
-	github.com/hasura/go-graphql-client v0.16.0
+	github.com/hasura/go-graphql-client v0.16.2
 	github.com/stretchr/testify v1.12.1
 )
 
